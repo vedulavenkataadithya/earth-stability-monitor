@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Earth Stability Monitor</title>
+
+<link rel="stylesheet" href="style.css" />
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+
+<body>
+
+<header>🌍 EARTH STABILITY MONITOR</header>
+
+<div class="panel" id="panel">
+    <div class="value">Click a country</div>
+    <div class="small">Energy stability intelligence system</div>
+</div>
+
+<div class="rightpanel">
+    <div class="value">Global Ranking</div>
+    <div id="ranking"></div>
+</div>
+
+<div id="map"></div>
+
+<div class="legend">
+<div><span class="box green"></span>Stable</div>
+<div><span class="box yellow"></span>Moderate</div>
+<div><span class="box red"></span>High Stress</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

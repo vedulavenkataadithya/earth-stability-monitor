@@ -1,0 +1,64 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #050816;
+    color: #e5e7eb;
+}
+
+header {
+    padding: 12px;
+    text-align: center;
+    background: #0b1220;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+#map {
+    height: 92vh;
+    width: 100%;
+}
+
+.panel, .rightpanel {
+    position: absolute;
+    top: 80px;
+    width: 280px;
+    background: rgba(15,23,42,0.95);
+    padding: 12px;
+    border-radius: 12px;
+    z-index: 999;
+}
+
+.panel { left: 15px; }
+.rightpanel { right: 15px; }
+
+.value { font-size: 14px; margin: 4px 0; }
+.small { font-size: 12px; opacity: 0.7; }
+
+.rank {
+    padding: 6px;
+    margin: 4px 0;
+    background: #111827;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.legend {
+    position: absolute;
+    bottom: 20px;
+    left: 15px;
+    background: rgba(15,23,42,0.9);
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 12px;
+}
+
+.box {
+    display:inline-block;
+    width:10px;
+    height:10px;
+    margin-right:5px;
+}
+
+.green { background:#22c55e; }
+.yellow { background:#facc15; }
+.red { background:#ef4444; }
